@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: hello-world
+  description: A simple Hello World service
+  annotations:
+    github.com/project-slug: RHDH-Homelab/hello-world
+  tags:
+    - typescript
+    - test
+spec:
+  type: service
+  lifecycle: experimental
+  owner: user:default/andrew-weida
